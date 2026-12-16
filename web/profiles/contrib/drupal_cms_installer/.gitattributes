@@ -1,0 +1,4 @@
+.cspell-project-words.txt export-ignore
+.deprecation-ignore.txt export-ignore
+/site-templates.yml export-ignore
+/tests export-ignore
